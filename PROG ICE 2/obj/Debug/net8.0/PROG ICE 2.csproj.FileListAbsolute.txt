@@ -1,0 +1,14 @@
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\bin\Debug\net8.0\PROG ICE 2.exe
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\bin\Debug\net8.0\PROG ICE 2.deps.json
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\bin\Debug\net8.0\PROG ICE 2.runtimeconfig.json
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\bin\Debug\net8.0\PROG ICE 2.dll
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\bin\Debug\net8.0\PROG ICE 2.pdb
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.AssemblyInfoInputs.cache
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.AssemblyInfo.cs
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.csproj.CoreCompileInputs.cache
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.dll
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\refint\PROG ICE 2.dll
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.pdb
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\PROG ICE 2.genruntimeconfig.cache
+C:\Users\musan\OneDrive - ADvTECH Ltd\PROG_ICE_2\PROG ICE 2\PROG ICE 2\obj\Debug\net8.0\ref\PROG ICE 2.dll
