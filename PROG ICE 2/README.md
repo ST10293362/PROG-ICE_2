@@ -64,14 +64,9 @@ PROG ICE 2/
 - Nullable reference type handling
 
 **Screenshot Placeholder:**
-```
-[SCREENSHOT: Task 1 - Dictionary Operations Output]
-- Shows initial student dictionary
-- Demonstrates adding new student
-- Shows removal of student ID 1003
-- Displays search result for student ID 1002
-- Shows final count of students
-```
+<img width="615" height="795" alt="Screenshot 2025-10-05 210138" src="https://github.com/user-attachments/assets/8a8a6bfd-3700-44a4-b738-ca3828b20d87" />
+
+
 
 ### Task 3 — Working with Sets
 
@@ -89,13 +84,8 @@ PROG ICE 2/
 - Formatted output with bullet points
 
 **Screenshot Placeholder:**
-```
-[SCREENSHOT: Task 3 - HashSet Operations Output]
-- Shows addition of 5 course codes
-- Demonstrates failed attempt to add duplicate 'MATH101'
-- Displays all unique course codes
-- Shows total count of unique courses
-```
+<img width="604" height="577" alt="Screenshot 2025-10-05 210150" src="https://github.com/user-attachments/assets/3b95e3d8-8b0d-4f39-b602-d9eec55fe094" />
+
 
 ### Task 4 — Set Operations
 
@@ -117,14 +107,8 @@ PROG ICE 2/
 - Alphabetical sorting for union results
 
 **Screenshot Placeholder:**
-```
-[SCREENSHOT: Task 4 - Set Operations Output]
-- Shows Math and Science class student lists
-- Displays intersection results (students in both)
-- Shows difference results (students only in Math)
-- Displays union results (all unique students)
-- Shows summary with counts
-```
+<img width="395" height="784" alt="Screenshot 2025-10-05 210205" src="https://github.com/user-attachments/assets/fc7aa875-b69f-44a2-86b2-26902452f8f5" />
+
 
 ## Code Quality Features
 
